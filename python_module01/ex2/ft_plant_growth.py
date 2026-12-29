@@ -3,17 +3,17 @@ class Plant:
     days_old: int
     name: str
     height: float
-    speed_grow: int
+    speed_grow: float
 
-    def show(self):
+    def show(self) -> None:
         print(f"{self.name}: {self.height:.1f}cm, {self.days_old} days old")
         return
 
-    def grow(self):
+    def grow(self) -> None:
         self.height += self.speed_grow
         return
 
-    def age(self):
+    def age(self) -> None:
         self.days_old += 1
         return
 
